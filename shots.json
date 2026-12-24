@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-valley.jpg", "query": "?shot=1&seed=14" },
+  { "name": "2-ride-bridge.jpg", "query": "?shot=2&seed=14" },
+  { "name": "3-full-map.jpg", "query": "?shot=3&seed=14" },
+  { "name": "4-delivery-report.jpg", "query": "?shot=4&seed=14" }
+]
